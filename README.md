@@ -1,10 +1,9 @@
 # Das & Singh Exports — Official Website
 
-> **Connecting India's rich agricultural heritage and premium hair solutions to global markets through ethical sourcing, hygienic processing, and unwavering quality standards.**
+> **Certified Indian exporter of Bihar Phool Makhana (Fox Nuts / Lotus Seeds), supplying raw, roasted, and flavoured grades to global markets.**
 
-An export-grade, modern web platform for **Das & Singh Exports** showcasing:
+An export-grade web platform for **Das & Singh Exports** showcasing:
 - **Phool Makhana (Fox Nuts / Lotus Seeds)**: Raw dried, puffed, and flavored grades (2 Suta to 6+ Suta) sourced from Bihar, India.
-- **100% Virgin Indian Human Hair**: Ethically sourced, cuticle-intact human hair extensions for international salons and distributors (Supplied in strategic partnership with [Jana Human Hair](https://janahumanhair.com/)).
 - **Government Certifications & Approvals**: APEDA, FSSAI, IEC, DGFT, FIEO, Spices Board India, and GST registered export house.
 - **Executive Leadership & Global Vision**: Meet the founders and domain experts spearheading international trade.
 - **Global Compliance & HSN Directory**: Documentation, phytosanitary certifications, and destination freight logistics.
@@ -19,7 +18,6 @@ An export-grade, modern web platform for **Das & Singh Exports** showcasing:
 | **19041090** | **Roasted / Puffed Makhana** | Naturally puffed and hygienically roasted makhana seeds for snacking and repackaging. |
 | **19041090** | **Flavoured / Seasoned Makhana** | Puffed and roasted fox nuts blended with gourmet dry seasoning and spices. |
 | **20081929** | **Prepared & Processed Makhana** | Value-added recipes including Spiced, Masala, Cheese, Peri-Peri in retail pouches. |
-| **67030010** | **Human Hair & Extensions** | 100% Natural, cuticle-aligned virgin human hair, dressed, thinned, and export-compliant. |
 
 ---
 
@@ -47,7 +45,6 @@ Das & Singh Exports/
 │   ├── hero-showcase.jpg
 │   ├── about-export.jpg
 │   ├── makhana-health.jpg
-│   ├── premium-human-hair.jpg
 │   ├── flavoured-makhana.jpg
 │   ├── pillar-sourcing.jpg
 │   ├── pillar-hygiene.jpg

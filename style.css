@@ -460,17 +460,7 @@ header[id] {
 .hero-bg {
     position: absolute;
     inset: 0;
-    background:
-        radial-gradient(
-            circle at 80% 30%,
-            rgba(197, 155, 85, 0.18),
-            transparent 32%
-        ),
-        radial-gradient(
-            circle at 10% 80%,
-            rgba(29, 84, 61, 0.1),
-            transparent 35%
-        );
+    background: linear-gradient(180deg, rgba(238, 236, 226, 0.35) 0%, rgba(248, 247, 242, 0) 100%);
     pointer-events: none;
 }
 
@@ -546,13 +536,7 @@ header[id] {
 .quote-content h2 span {
     color: var(--green-light);
     font-style: italic;
-    background: linear-gradient(135deg, var(--green), var(--gold));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
     display: inline-block;
-    padding-right: 0.15em;
-    padding-left: 0.02em;
-    overflow: visible;
 }
 
 .hero-content > p {
@@ -616,19 +600,13 @@ header[id] {
     position: absolute;
     top: 10px;
     right: 0;
-    width: 84%;
+    width: 88%;
     height: 470px;
     overflow: hidden;
-    border-radius: 170px 170px 18px 18px;
-    background:
-        linear-gradient(
-            145deg,
-            #c9b07e,
-            #e5d8b9 40%,
-            #496b56 100%
-        );
-    box-shadow: 0 30px 80px rgba(20, 37, 29, 0.18);
-    border: 2px solid rgba(197, 155, 85, 0.3);
+    border-radius: 18px;
+    background: #e9e4d6;
+    box-shadow: 0 24px 55px rgba(20, 37, 29, 0.15);
+    border: 1px solid rgba(197, 155, 85, 0.25);
 }
 
 .hero-img {
@@ -696,14 +674,12 @@ header[id] {
 
 .floating-card-primary {
     left: 0;
-    bottom: 30px;
-    animation: floatingPrimary 4s ease-in-out infinite;
+    bottom: 28px;
 }
 
 .floating-card-secondary {
-    right: -15px;
-    top: 40px;
-    animation: floatingSecondary 4.5s ease-in-out infinite;
+    right: -12px;
+    top: 32px;
 }
 
 .floating-icon {
@@ -745,31 +721,7 @@ header[id] {
 }
 
 .circle-decoration {
-    position: absolute;
-    right: -40px;
-    top: 50px;
-    width: 120px;
-    height: 120px;
-    border: 1px solid rgba(197, 155, 85, 0.45);
-    border-radius: 50%;
-}
-
-@keyframes floatingPrimary {
-    0%, 100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-8px);
-    }
-}
-
-@keyframes floatingSecondary {
-    0%, 100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(8px);
-    }
+    display: none;
 }
 
 
@@ -811,12 +763,12 @@ header[id] {
 }
 
 .stat strong {
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .stat span {
-    color: rgba(255,255,255,0.55);
-    font-size: 10px;
+    color: rgba(255,255,255,0.72);
+    font-size: 11.5px;
 }
 
 
@@ -866,8 +818,8 @@ header[id] {
 
 .products-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
 }
 
 .product-card {
@@ -875,15 +827,16 @@ header[id] {
     border-radius: 13px;
     overflow: hidden;
     border: 1px solid var(--border);
-    transition: 0.4s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
     display: flex;
     flex-direction: column;
     height: 100%;
 }
 
 .product-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 25px 60px rgba(20, 37, 29, 0.1);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(20, 37, 29, 0.08);
+    border-color: rgba(197, 155, 85, 0.4);
 }
 
 .product-image {
@@ -968,7 +921,7 @@ header[id] {
 
 .product-content p {
     color: var(--text);
-    font-size: 12.5px;
+    font-size: 13.5px;
     line-height: 1.7;
     margin-bottom: 18px;
 }
@@ -1159,7 +1112,7 @@ header[id] {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 11px;
+    font-size: 12.5px;
     font-weight: 600;
 }
 
@@ -1240,8 +1193,8 @@ header[id] {
 
 .feature-card p {
     color: var(--text);
-    font-size: 11px;
-    line-height: 1.8;
+    font-size: 13px;
+    line-height: 1.7;
     margin-top: 10px;
 }
 
@@ -1473,11 +1426,11 @@ header[id] {
 }
 
 .process-step p {
-    max-width: 170px;
+    max-width: 210px;
     margin: 8px auto 0;
     color: var(--text);
-    font-size: 11px;
-    line-height: 1.7;
+    font-size: 13px;
+    line-height: 1.65;
 }
 
 .process-line {
@@ -2435,9 +2388,9 @@ header[id] {
 }
 
 .pillar-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 25px 50px rgba(18, 56, 42, 0.12);
-    border-color: rgba(197, 155, 85, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(18, 56, 42, 0.09);
+    border-color: rgba(197, 155, 85, 0.35);
 }
 
 .pillar-visual {
@@ -2530,7 +2483,7 @@ header[id] {
 
 .pillar-content p {
     color: var(--text);
-    font-size: 12.5px;
+    font-size: 13.5px;
     line-height: 1.7;
     margin-bottom: 20px;
 }
@@ -2551,7 +2504,7 @@ header[id] {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 11.5px;
+    font-size: 12.5px;
     color: var(--dark);
     font-weight: 500;
 }
@@ -2892,260 +2845,6 @@ header[id] {
     color: var(--text);
     line-height: 1.5;
     margin: 0;
-}
-
-
-/* =========================================
-   PREMIUM HAIR CATEGORIES
-========================================= */
-
-.hair-categories-section {
-    background: var(--cream);
-    position: relative;
-    padding: 100px 0;
-}
-
-.partner-badge-banner {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: rgba(197, 155, 85, 0.08);
-    border: 1px solid rgba(197, 155, 85, 0.35);
-    padding: 8px 18px;
-    border-radius: 30px;
-    margin: 14px auto 18px;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.partner-lead {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--dark);
-}
-
-.partner-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    color: var(--green);
-    background: #ffffff;
-    padding: 4px 12px;
-    border-radius: 20px;
-    border: 1px solid rgba(18, 56, 42, 0.15);
-    font-size: 12px;
-    font-weight: 700;
-    transition: all 0.25s ease;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-}
-
-.partner-link i {
-    color: var(--gold);
-    font-size: 11px;
-}
-
-.partner-link .partner-ext-icon {
-    font-size: 10px;
-    opacity: 0.8;
-}
-
-.partner-link:hover {
-    background: var(--green);
-    color: #ffffff;
-    border-color: var(--green);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(18, 56, 42, 0.15);
-}
-
-.partner-link:hover i {
-    color: #ffffff;
-}
-
-.hair-intro-p {
-    max-width: 680px;
-    margin: 0 auto 50px;
-    color: var(--text);
-    font-size: 14px;
-    line-height: 1.75;
-    text-align: center;
-}
-
-.hair-categories-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.hair-cat-card {
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 30px 26px;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    overflow: hidden;
-    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
-    box-shadow: 0 4px 18px rgba(18, 56, 42, 0.03);
-}
-
-.hair-cat-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, var(--gold), transparent 80%);
-    opacity: 0;
-    transition: opacity 0.35s ease;
-}
-
-.hair-cat-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 20px 45px rgba(18, 56, 42, 0.09);
-    border-color: rgba(197, 155, 85, 0.45);
-}
-
-.hair-cat-card:hover::before {
-    opacity: 1;
-}
-
-.hair-cat-img-wrapper {
-    position: relative;
-    width: 100%;
-    height: 220px;
-    border-radius: 12px;
-    overflow: hidden;
-    margin-bottom: 20px;
-    background: #e9ece7;
-    border: 1px solid rgba(20, 37, 29, 0.08);
-}
-
-.hair-cat-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.4s ease;
-}
-
-.hair-cat-card:hover .hair-cat-img {
-    transform: scale(1.05);
-}
-
-.hair-cat-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 16px;
-}
-
-.hair-cat-icon {
-    width: 48px;
-    height: 48px;
-    background: linear-gradient(135deg, var(--green), var(--green-light));
-    color: var(--gold);
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    font-size: 18px;
-    box-shadow: 0 6px 16px rgba(18, 56, 42, 0.15);
-    flex-shrink: 0;
-}
-
-.hair-cat-badge {
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 0.8px;
-    text-transform: uppercase;
-    color: var(--green);
-    background: rgba(18, 56, 42, 0.08);
-    padding: 4px 10px;
-    border-radius: 20px;
-}
-
-.hair-cat-card h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 21px;
-    color: var(--dark);
-    margin-bottom: 10px;
-    line-height: 1.3;
-}
-
-.hair-cat-desc {
-    font-size: 12.8px;
-    color: var(--text);
-    line-height: 1.68;
-    margin-bottom: 20px;
-}
-
-.hair-cat-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 22px 0;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.hair-cat-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 12.2px;
-    color: var(--dark);
-    line-height: 1.55;
-}
-
-.hair-cat-list li i {
-    color: var(--gold);
-    font-size: 11px;
-    margin-top: 3px;
-    flex-shrink: 0;
-}
-
-.hair-cat-footer {
-    margin-top: auto;
-    padding-top: 16px;
-    border-top: 1px dashed rgba(20, 37, 29, 0.12);
-}
-
-.hair-cat-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 11.5px;
-    font-weight: 700;
-    color: var(--green);
-    transition: color 0.2s ease;
-}
-
-.hair-cat-cta i {
-    color: var(--gold);
-    font-size: 10px;
-    transition: transform 0.2s ease;
-}
-
-.hair-cat-card:hover .hair-cat-cta {
-    color: var(--gold);
-}
-
-.hair-cat-card:hover .hair-cat-cta i {
-    transform: translateX(3px);
-}
-
-@media (max-width: 992px) {
-    .hair-categories-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 650px) {
-    .hair-categories-grid {
-        grid-template-columns: 1fr;
-    }
 }
 
 
@@ -3504,8 +3203,8 @@ header[id] {
 
 .hsn-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 16px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
     margin-bottom: 45px;
 }
 
@@ -3545,7 +3244,7 @@ header[id] {
 }
 
 .hsn-card p {
-    font-size: 12px;
+    font-size: 13px;
     color: var(--text);
     line-height: 1.6;
     margin: 0;
@@ -3553,7 +3252,7 @@ header[id] {
 
 @media (max-width: 1100px) {
     .hsn-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -3982,11 +3681,6 @@ html, body {
     .leader-card {
         grid-template-columns: 200px 1fr;
     }
-
-    .hair-categories-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-    }
 }
 
 /* 3. Tablets & Small Laptops (769px - 1024px) */
@@ -4161,11 +3855,6 @@ html, body {
         gap: 14px;
     }
 
-    .hair-categories-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-    }
-
     .leadership-grid {
         grid-template-columns: 1fr;
         gap: 26px;
@@ -4328,7 +4017,7 @@ html, body {
     .main-image {
         width: 100%;
         height: 320px;
-        border-radius: 120px 120px 16px 16px;
+        border-radius: 16px;
     }
 
     .stats-grid {
@@ -4347,24 +4036,11 @@ html, body {
 
     .products-grid {
         grid-template-columns: 1fr;
-        gap: 28px;
-    }
-
-    .product-card {
-        padding: 22px 18px;
+        gap: 24px;
     }
 
     .product-image {
         height: 210px;
-    }
-
-    .hair-categories-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .hair-cat-img-wrapper {
-        height: 200px;
     }
 
     .leader-visual {
