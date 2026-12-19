@@ -113,6 +113,24 @@ document.addEventListener("DOMContentLoaded", () => {
                 left: 0,
                 behavior: "smooth"
             });
+        } else {
+            const hashLink = e.target.closest("a[href^='#']");
+            if (hashLink) {
+                const hash = hashLink.getAttribute("href");
+                if (hash && hash.length > 1) {
+                    const targetEl = document.querySelector(hash);
+                    if (targetEl) {
+                        e.preventDefault();
+                        targetEl.scrollIntoView({
+                            behavior: "smooth",
+                            block: "start"
+                        });
+                        if (window.history.pushState) {
+                            window.history.pushState(null, null, hash);
+                        }
+                    }
+                }
+            }
         }
     });
 
@@ -198,6 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 // Show success toast notification
                 if (toast) {
+                    toast.innerHTML = `<i class="fa-solid fa-circle-check"></i><div><strong>Inquiry received</strong><span>Our export desk will get back to you shortly with full documentation.</span></div>`;
                     toast.classList.add("show");
                     setTimeout(() => {
                         toast.classList.remove("show");
