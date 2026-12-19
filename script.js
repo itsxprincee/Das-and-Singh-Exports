@@ -2,7 +2,7 @@
 // CONFIGURATION: Google Sheets Web App URL
 // Paste your deployed Google Apps Script Web App URL below:
 // ==========================================
-const GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzdfvS6xFffAvf-kxyRbWcmuB1UbrALHSwH6cRbQZxynrAtP9_7NYGOPKD28gFaicXIpA/exec";
+const GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwTY4vUqf2jwAJrQIhHAOFGT0RbVhnFy9p4gmRkznNcBE2VGfuyFIObhVrMarYZ0B1TZA/exec";
 
 document.addEventListener("DOMContentLoaded", () => {
     // 1. Dynamic Year in Footer
