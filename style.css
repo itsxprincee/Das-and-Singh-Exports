@@ -1202,186 +1202,6 @@ header[id] {
 
 
 /* =========================================
-   MEET OUR LEADERSHIP
-========================================= */
-
-.leadership-section {
-    background: #fbfbf9;
-    position: relative;
-    padding: 90px 0;
-}
-
-.leadership-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 36px;
-    max-width: 1060px;
-    margin: 0 auto;
-}
-
-.leader-card {
-    background: #ffffff;
-    border: 1px solid rgba(20, 37, 29, 0.08);
-    border-top: 4px solid #851414;
-    border-radius: 12px;
-    overflow: hidden;
-    display: grid;
-    grid-template-columns: 340px 1fr;
-    box-shadow: 0 8px 30px rgba(18, 56, 42, 0.04);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.leader-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 18px 45px rgba(18, 56, 42, 0.09);
-}
-
-.leader-visual {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    min-height: 380px;
-    overflow: hidden;
-    background: #eef2ef;
-}
-
-.leader-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.6s ease;
-}
-
-.leader-card:hover .leader-img {
-    transform: scale(1.03);
-}
-
-.leader-card:nth-child(1) .leader-img {
-    object-position: center 18%;
-}
-
-.leader-card:nth-child(2) .leader-img {
-    object-position: center 15%;
-}
-
-.leader-card:nth-child(3) .leader-img {
-    object-position: center 15%;
-}
-
-.leader-card:nth-child(4) .leader-img {
-    object-position: center 20%;
-}
-
-.leader-content {
-    padding: 38px 42px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.leader-tags {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 12px;
-}
-
-.leader-role-tag {
-    background: #eaf1ed;
-    color: #12382a;
-    border-radius: 20px;
-    padding: 5px 14px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.8px;
-    text-transform: uppercase;
-    border: 1px solid rgba(18, 56, 42, 0.08);
-}
-
-.leader-exp-tag {
-    background: #fdf6e9;
-    color: #a4782b;
-    border: 1px solid #edd5a8;
-    border-radius: 20px;
-    padding: 5px 14px;
-    font-size: 11px;
-    font-weight: 600;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-}
-
-.leader-exp-tag i {
-    color: #a4782b;
-    font-size: 10.5px;
-}
-
-.leader-name {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 28px;
-    font-weight: 700;
-    color: #111827;
-    margin-top: 4px;
-    margin-bottom: 16px;
-    line-height: 1.2;
-}
-
-.leader-body p {
-    font-size: 14px;
-    color: #4a5953;
-    line-height: 1.75;
-    margin-bottom: 14px;
-}
-
-.leader-body p:last-child {
-    margin-bottom: 0;
-}
-
-.leader-quote {
-    margin-top: 24px;
-    padding-left: 16px;
-    border-left: 3.5px solid #851414;
-}
-
-.leader-quote blockquote {
-    font-size: 13.5px;
-    font-weight: 600;
-    font-style: italic;
-    color: #14251d;
-    line-height: 1.65;
-    margin: 0;
-}
-
-@media (max-width: 900px) {
-    .leader-card {
-        grid-template-columns: 1fr;
-    }
-
-    .leader-visual {
-        height: 360px;
-        min-height: 360px;
-    }
-
-    .leader-content {
-        padding: 30px 24px;
-    }
-}
-
-@media (max-width: 500px) {
-    .leader-visual {
-        height: 300px;
-        min-height: 300px;
-    }
-
-    .leader-name {
-        font-size: 24px;
-    }
-}
-
-
-/* =========================================
    PROCESS
 ========================================= */
 
@@ -1687,6 +1507,22 @@ header[id] {
 
 .leader-card:hover .leader-img {
     transform: scale(1.04);
+}
+
+.leader-card:nth-child(1) .leader-img {
+    object-position: center 18%;
+}
+
+.leader-card:nth-child(2) .leader-img {
+    object-position: center 15%;
+}
+
+.leader-card:nth-child(3) .leader-img {
+    object-position: center 15%;
+}
+
+.leader-card:nth-child(4) .leader-img {
+    object-position: center 20%;
 }
 
 .leader-img-overlay {
@@ -2526,16 +2362,6 @@ header[id] {
     background: var(--cream);
 }
 
-.grades-block,
-.nutrition-block {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 45px;
-    margin-bottom: 40px;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.02);
-}
-
 .block-header {
     text-align: center;
     margin-bottom: 35px;
@@ -2655,199 +2481,6 @@ header[id] {
 .grade-pill.gold {
     background: var(--gold);
     color: white;
-}
-
-.nutrition-grid {
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 16px;
-    margin-bottom: 40px;
-}
-
-.nutrition-card {
-    background: #f8faf8;
-    border: 1px solid #e5ebe5;
-    border-radius: 12px;
-    padding: 22px 14px;
-    text-align: center;
-    transition: transform 0.25s ease, background 0.25s ease;
-}
-
-.nutrition-card:hover {
-    transform: translateY(-4px);
-    background: #ffffff;
-    border-color: var(--gold);
-    box-shadow: 0 10px 25px rgba(18, 56, 42, 0.06);
-}
-
-.nutrition-icon {
-    font-size: 18px;
-    color: var(--green);
-    margin-bottom: 8px;
-}
-
-.nutrition-val {
-    font-size: 22px;
-    font-weight: 700;
-    color: var(--dark);
-    line-height: 1.1;
-    margin-bottom: 4px;
-}
-
-.nutrition-val small {
-    font-size: 11px;
-    color: var(--text);
-    font-weight: 500;
-}
-
-.nutrition-name {
-    font-size: 11px;
-    color: var(--text);
-    font-weight: 600;
-    letter-spacing: 0.2px;
-}
-
-.characteristics-box {
-    background: #f3f7f4;
-    border-radius: 16px;
-    padding: 40px 35px;
-    border: 1px solid #dbe6dc;
-}
-
-.characteristics-box h4 {
-    font-family: "Playfair Display", serif;
-    font-size: 22px;
-    color: var(--green);
-    margin-bottom: 25px;
-    text-align: center;
-}
-
-.characteristics-container {
-    display: grid;
-    grid-template-columns: 0.95fr 1.05fr;
-    gap: 28px;
-    align-items: stretch;
-}
-
-.characteristics-visual {
-    position: relative;
-    width: 100%;
-    min-height: 320px;
-    display: flex;
-}
-
-.char-image-wrapper {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    min-height: 320px;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 15px 35px rgba(18, 56, 42, 0.12);
-    border: 1px solid rgba(18, 56, 42, 0.1);
-}
-
-.char-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.5s ease;
-}
-
-.char-image-wrapper:hover .char-img {
-    transform: scale(1.04);
-}
-
-.char-img-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, rgba(18, 56, 42, 0) 50%, rgba(18, 56, 42, 0.85) 100%);
-    pointer-events: none;
-}
-
-.char-img-badge {
-    position: absolute;
-    bottom: 15px;
-    left: 15px;
-    right: 15px;
-    background: rgba(18, 56, 42, 0.92);
-    backdrop-filter: blur(8px);
-    color: white;
-    padding: 12px 14px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-}
-
-.char-img-badge i {
-    width: 32px;
-    height: 32px;
-    min-width: 32px;
-    display: grid;
-    place-items: center;
-    background: var(--gold);
-    color: white;
-    border-radius: 50%;
-    font-size: 13px;
-}
-
-.char-img-badge strong {
-    display: block;
-    font-size: 12px;
-    font-weight: 700;
-}
-
-.char-img-badge span {
-    font-size: 10px;
-    color: rgba(255, 255, 255, 0.78);
-    display: block;
-}
-
-.characteristics-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
-}
-
-.char-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    background: white;
-    padding: 16px 18px;
-    border-radius: 10px;
-    border: 1px solid #e1ebe2;
-    transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.char-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--green);
-}
-
-.char-card i {
-    font-size: 20px;
-    color: var(--gold);
-    margin-top: 2px;
-    flex-shrink: 0;
-}
-
-.char-card strong {
-    display: block;
-    font-size: 12.5px;
-    color: var(--dark);
-    margin-bottom: 3px;
-}
-
-.char-card p {
-    font-size: 11.5px;
-    color: var(--text);
-    line-height: 1.5;
-    margin: 0;
 }
 
 
@@ -3683,10 +3316,6 @@ html, body {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
     }
-
-    .leader-card {
-        grid-template-columns: 200px 1fr;
-    }
 }
 
 /* 3. Tablets & Small Laptops (769px - 1024px) */
@@ -4321,7 +3950,7 @@ html, body {
     .floating-whatsapp,
     .menu-btn,
     .download-specs-btn,
-    .site-footer,
+    .footer,
     .quote-section {
         display: none !important;
     }
