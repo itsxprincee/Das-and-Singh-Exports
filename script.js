@@ -5,10 +5,10 @@
 const GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwTY4vUqf2jwAJrQIhHAOFGT0RbVhnFy9p4gmRkznNcBE2VGfuyFIObhVrMarYZ0B1TZA/exec";
 
 document.addEventListener("DOMContentLoaded", () => {
-    // 1. Dynamic Year in Footer
+    // 1. Footer Year
     const yearEl = document.getElementById("year");
     if (yearEl) {
-        yearEl.textContent = new Date().getFullYear();
+        yearEl.textContent = Math.max(2027, new Date().getFullYear());
     }
 
     // 2. Header & Navbar Scroll Effect
